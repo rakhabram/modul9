@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\modul9.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\modul9.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|e:\\tugas\\s4\\konstruksi_pl\\week 9\\modul9\\modul9\\modul9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0F6F9BB9-B003-5BA6-262B-E11F4B3A1B6D}|Modul9\\Modul9.csproj|solutionrelative:modul9\\modul9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\appsettings.json",
+              "RelativeDocumentMoniker": "Modul9\\appsettings.json",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\appsettings.json",
+              "RelativeToolTip": "Modul9\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-28T10:13:46.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "Modul9\\Controllers\\MoviesController.cs",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "Modul9\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:17:17.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Modul9\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Modul9\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:00:48.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Modul9\\WeatherForecast.cs",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\WeatherForecast.cs",
+              "RelativeToolTip": "Modul9\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T10:00:42.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Movie.cs",
+              "RelativeDocumentMoniker": "Modul9\\Movie.cs",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Movie.cs",
+              "RelativeToolTip": "Modul9\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:35:33.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Program.cs",
+              "RelativeDocumentMoniker": "Modul9\\Program.cs",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Program.cs",
+              "RelativeToolTip": "Modul9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:33:44.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Modul9.csproj",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Modul9.csproj",
+              "RelativeDocumentMoniker": "Modul9\\Modul9.csproj",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Modul9.csproj",
+              "RelativeToolTip": "Modul9\\Modul9.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-28T05:33:16.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Modul9.http",
+              "DocumentMoniker": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Modul9.http",
+              "RelativeDocumentMoniker": "Modul9\\Modul9.http",
+              "ToolTip": "E:\\tugas\\s4\\konstruksi_PL\\week 9\\Modul9\\Modul9\\Modul9.http",
+              "RelativeToolTip": "Modul9\\Modul9.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-28T05:31:15.86Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
